@@ -1,0 +1,12 @@
+# ILLUSTRATIVE EXAMPLE DATA - synthetic numbers chosen to demonstrate the
+# analysis workflow and to be of a plausible order of magnitude for gases
+# on pristine MoS2. These are NOT results from a real calculation and must
+# not be cited. Replace with your own converged DFT total energies.
+# charge_transfer_e: positive = net electron transfer from gas to substrate.
+gas,e_complex_ev,e_substrate_ev,e_gas_ev,band_gap_before_ev,band_gap_after_ev,charge_transfer_e
+H2,-555.180,-523.400,-31.700,1.680,1.675,0.004
+CO,-829.860,-523.400,-306.250,1.680,1.660,0.018
+H2O,-990.940,-523.400,-467.300,1.680,1.665,0.021
+NH3,-820.520,-523.400,-296.800,1.680,1.640,0.045
+SO2,-1609.450,-523.400,-1085.600,1.680,1.620,-0.067
+NO2,-1136.480,-523.400,-612.400,1.680,1.580,-0.118

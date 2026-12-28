@@ -1,0 +1,11 @@
+# ILLUSTRATIVE EXAMPLE DATA - synthetic mesh-cutoff convergence series for
+# a 27-atom (3x3) MoS2 supercell, to demonstrate the convergence checker.
+# parameter = mesh cutoff in Ry; energies in eV.
+parameter,total_energy_ev
+200,-523.312000
+250,-523.371000
+300,-523.392000
+350,-523.398000
+400,-523.400000
+450,-523.400500
+500,-523.401000

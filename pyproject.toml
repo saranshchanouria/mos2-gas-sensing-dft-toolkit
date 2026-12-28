@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mos2-gas-sensing-dft-toolkit"
+version = "0.1.0"
+description = "Analyse DFT gas-sensing calculations for MoS2 and related 2D materials: SIESTA parsing, adsorption energies, recovery times, convergence tests."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Saransh Chanouria" }]
+keywords = ["DFT", "SIESTA", "MoS2", "gas sensing", "materials science", "adsorption"]
+
+[project.scripts]
+mos2-toolkit = "mos2_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

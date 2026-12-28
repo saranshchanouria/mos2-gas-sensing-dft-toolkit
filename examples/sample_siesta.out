@@ -1,0 +1,12 @@
+Synthetic excerpt in SIESTA output format, for parser demonstration only.
+Not output from a real calculation.
+
+siesta: Mesh cutoff = 300.000 Ry
+siesta: E_KS(eV) =     -523.388412
+siesta: Fermi =         -4.812300
+siesta: E_KS(eV) =     -523.391905
+siesta: Fermi =         -4.815600
+SCF cycle converged in 14 iterations
+siesta: Total =         -523.392000
+siesta: Fermi =         -4.816000
+Band gap = 1.680 eV

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="288" viewBox="0 0 720 288" font-family="sans-serif" font-size="13">
+<rect width="720" height="288" fill="white"/>
+<text x="360.0" y="26" text-anchor="middle" font-size="16" font-weight="bold">Adsorption energy by gas (eV)</text>
+<line x1="630" y1="40" x2="630" y2="252" stroke="#444" stroke-width="1"/>
+<text x="80" y="67" text-anchor="end">NO2</text>
+<rect x="90.0" y="52" width="540.0" height="20" fill="#2563eb" rx="3"/>
+<text x="638" y="67">-0.68</text>
+<text x="80" y="101" text-anchor="end">SO2</text>
+<rect x="272.6" y="86" width="357.4" height="20" fill="#2563eb" rx="3"/>
+<text x="638" y="101">-0.45</text>
+<text x="80" y="135" text-anchor="end">NH3</text>
+<rect x="375.9" y="120" width="254.1" height="20" fill="#2563eb" rx="3"/>
+<text x="638" y="135">-0.32</text>
+<text x="80" y="169" text-anchor="end">H2O</text>
+<rect x="439.4" y="154" width="190.6" height="20" fill="#2563eb" rx="3"/>
+<text x="638" y="169">-0.24</text>
+<text x="80" y="203" text-anchor="end">CO</text>
+<rect x="463.2" y="188" width="166.8" height="20" fill="#2563eb" rx="3"/>
+<text x="638" y="203">-0.21</text>
+<text x="80" y="237" text-anchor="end">H2</text>
+<rect x="566.5" y="222" width="63.5" height="20" fill="#2563eb" rx="3"/>
+<text x="638" y="237">-0.08</text>
+<text x="360.0" y="278" text-anchor="middle" fill="#555">More negative = stronger binding. Example data are illustrative; see examples/sample_results.csv.</text>
+</svg>

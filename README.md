@@ -132,9 +132,7 @@ docs/              methodology, assumptions and limitations
 - [ ] Compare pristine, defected and doped MoS2 within one report.
 
 ## Author
-
-Saransh Chanouria — MSc Physics (2024), thesis on DFT modelling of
-MoS2 nanostructures for gas sensing with SIESTA/PBE-GGA.
+DFT modelling of MoS2 nanostructures for gas sensing with SIESTA/PBE-GGA.
 GitHub: [@saranshchanouria](https://github.com/saranshchanouria)
 
 ## License
